@@ -1,10 +1,11 @@
-Esta é uma página wiki sobre a instalação do seminário `LoggingLab`. Para executar esse cenário, você precisará de:
+Esta é uma página wiki sobre a instalação do <!--para o --> seminário `LoggingLab`. Para executar esse cenário <!--Para aproveitar ao máximo esse workshop prático-->, você precisará de:
 
 * R: uma linguagem de programação usada para desenvolver o pacote `LoggingLab`
 * Rstudio: um ambiente de desenvolvimento integrado para R, uma linguagem de programação para computação estatística e gráficos 
+<!-- Why do you not define R as you do here ?, it would make more sense-->
 * Git: um sistema de controle de versão distribuído que rastreia alterações em qualquer conjunto de arquivos de computador
-* Clone do projeto: uma cópia deste seminário
-* Inicialização do ambiente: para usar este projeto com o R no Rstudio
+* Clone do projeto: uma cópia <!--do conteúdo--> deste seminário
+* Inicialização do ambiente R <!--ou seja, todos os pacotes necessários para o seminário-->: para usar este projeto com o R no Rstudio
 * Teste: para confirmar que a instalação foi realizada corretamente
 
 # R
@@ -19,7 +20,11 @@ Da mesma forma, caso ainda não o tenha, recomendo que você use o R no ambiente
 
 Você precisará de uma instalação local do Git em seu computador. Você pode baixar e instalar o Git em https://git-scm.com/downloads/win.
 
+<!-- Here they don't need to configure git and then configure RStudio to use git ? -->
+
 # Clone do projeto
+
+<!-- Don't they need a githib account to be able to clone?-->
 
 Comece abrindo o Rstudio:
 ![image](https://github.com/user-attachments/assets/36be17cc-9d7f-4b25-834e-a7ea35f1d682)
@@ -45,6 +50,7 @@ Em seguida, crie o projeto. Parabéns :clap:, você está quase pronto!
 # Inicialização do ambiente
 
 Se você não tiver instalado o `renv` com o seguinte comando no R:
+<!-- I'd be suppised they have it, I suggest saying "Você precisa instalar o.."-->
 
 ```
 install.packages("renv")
@@ -71,6 +77,8 @@ Em seguida, clique no botão “render” ou use o atalho de teclado CTRL + SHIF
 :warning: Essa etapa pode demorar um pouco.
 
 Se tudo correu bem, parabéns :clap:! Caso contrário, não hesite em entrar em contato conosco usando o [GitHub Issues](https://github.com/sylvainschmitt/Seminario_LoggingLab/issues) para obter assistência.
+
+<!-- Here some might want to throw there computer through the window if they have problem, si I'm not sure that they would want to create an issue... Should we give our emails?-->
 
 Esperamos vê-lo no seminário :heart: 
 
