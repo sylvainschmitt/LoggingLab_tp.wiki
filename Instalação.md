@@ -1,0 +1,1 @@
+Esta é uma página wiki sobre a instalação do seminário LoggingLab.
