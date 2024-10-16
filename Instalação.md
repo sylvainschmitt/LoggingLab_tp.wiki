@@ -21,6 +21,56 @@ Você precisará de uma instalação local do Git em seu computador. Você pode 
 
 # Clone do projeto
 
+Comece abrindo o Rstudio:
+![image](https://github.com/user-attachments/assets/36be17cc-9d7f-4b25-834e-a7ea35f1d682)
+
+Em seguida, vá para “File” e "New Project...":
+
+![image](https://github.com/user-attachments/assets/76d5560d-6cd2-448f-a2f8-7cdfceab8240)
+
+Selecione “Version Control”:
+
+![image](https://github.com/user-attachments/assets/38ee4807-de0d-445b-a4da-16a75c93be8e)
+
+Selecione “Git”:
+
+![image](https://github.com/user-attachments/assets/699165fe-163b-4504-936f-afb0a188f5a0)
+
+Digite o seguinte endereço de projeto “https://github.com/sylvainschmitt/Seminario_LoggingLab” e escolha a pasta de destino:
+
+![image](https://github.com/user-attachments/assets/afa06911-cf0a-4ec9-9b99-9e03a0911e15)
+
+Em seguida, crie o projeto. Parabéns :clap:, você está quase pronto!
+
 # Inicialização do ambiente
 
+Se você não tiver instalado o `renv` com o seguinte comando no R:
+
+```
+install.packages("renv")
+```
+
+Em seguida, prepare o ambiente de trabalho:
+
+```
+renv::restore(prompt = FALSE)
+```
+
+:warning: Essa etapa pode demorar um pouco, pois instala os pacotes R necessários para o seminário.
+
 # Teste
+
+Para verificar se tudo está pronto, você pode compilar a apresentação. Para fazer isso, abra o arquivo `index.qmd` no Rstudio:
+
+![image](https://github.com/user-attachments/assets/5dc93dd3-c9da-4c03-99f3-7565c4c530dd)
+
+Em seguida, clique no botão “render” ou use o atalho de teclado CTRL + SHIFT + K:
+
+![image](https://github.com/user-attachments/assets/25e39164-6717-40bd-b5bb-4bb82ed17226)
+
+:warning: Essa etapa pode demorar um pouco.
+
+Se tudo correu bem, parabéns :clap:! Caso contrário, não hesite em entrar em contato conosco usando o [GitHub Issues](https://github.com/sylvainschmitt/Seminario_LoggingLab/issues) para obter assistência.
+
+Esperamos vê-lo no seminário :heart: 
+
