@@ -73,7 +73,7 @@ Em seguida, clique no botão “render” ou use o atalho de teclado CTRL + SHIF
 
 Se tudo correu bem, parabéns :clap:! 
 
-:broken_heart: Caso contrário, não hesite em entrar em contato conosco usando nes e-mails. 
+:broken_heart: Caso contrário, não hesite em entrar em contato conosco usando nossos e-mails. 
 
 :nerd_face: Para os mais nerds, você pode usar o [GitHub Issues](https://github.com/sylvainschmitt/Seminario_LoggingLab/issues) para obter ajuda.
 
