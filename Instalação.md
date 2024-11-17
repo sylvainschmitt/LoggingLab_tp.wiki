@@ -45,16 +45,16 @@ Em seguida, crie o projeto. Parabéns :clap:, você está quase pronto!
 
 # Inicialização do ambiente
 
-Você precisa instalar o pacote `renv` com o seguinte comando no R :
+Você precisa prepare o ambiente de trabalho no R :
 
 ```
-install.packages("renv")
+install.packages(c("devtools", "tidyverse", "sf", "terra", "tidyterra"))
 ```
 
-Em seguida, prepare o ambiente de trabalho:
+Em seguida, você pode instalar o pacote LoggingLab:
 
 ```
-renv::restore(prompt = FALSE)
+devtools::install_github("VincyaneBadouard/LoggingLab")
 ```
 
 :warning: Essa etapa pode demorar um pouco, pois instala os pacotes R necessários para o seminário.
