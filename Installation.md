@@ -32,7 +32,7 @@ Sélectionnez « Git » :
 
 ![image](https://github.com/user-attachments/assets/699165fe-163b-4504-936f-afb0a188f5a0)
 
-Saisissez l'adresse suivante pour le projet « https://github.com/sylvainschmitt/Seminario_LoggingLab » et choisissez le dossier de destination :
+Saisissez l'adresse suivante pour le projet « https://github.com/sylvainschmitt/LoggingLab_tp » et choisissez le dossier de destination :
 
 ![image](https://github.com/user-attachments/assets/afa06911-cf0a-4ec9-9b99-9e03a0911e15)
 
